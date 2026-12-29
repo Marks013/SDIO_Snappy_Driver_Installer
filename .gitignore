@@ -1,0 +1,13 @@
+/deps/
+/obj/
+/lib/
+/logs/
+/drivers/
+/indexes/
+/torrent/
+/update/
+/*.exe
+/*.pdb
+/*.cfg
+/build.log
+/resources/install64.exe

@@ -1,0 +1,26 @@
+# Mudanças em relação ao SDIO r898
+
+Base: Snappy Driver Installer Origin, repositório SVN oficial no SourceForge, revisão 898.
+Modificações feitas em dezembro de 2026.
+
+- Port para MSVC v143 (C++17) e libtorrent 2.0; ponteiros de tema corrigidos para 64 bits.
+- Parser de temas aceita arquivos CRLF; flags de 64 bits (FLAG_UPDATESOK etc.) corrigidas.
+- mkdir_r (= vs ==), overflow em strcpy, vazamento em AppPathW e conversão de texto sem truncar caracteres.
+- Tradução pt-BR completa (tools\SDIO\langs\brazilian.txt) e nomes amigáveis de categorias de driver.
+- Tema "SDI Escuro" (tools\SDIO\themes\sdi_escuro.txt + win11dark) e ajustes de layout/espaçamento.
+- Compila com 0 avisos no Visual Studio 2022.
+- O build.cmd compila a biblioteca de extração 7z a partir de external\SevenZ\build\CPP (Common0.h reconstruído, pois falta na árvore oficial).
+- Aviso de reinício só aparece se algum driver instalou com sucesso e pediu reinício.
+- Novo: opção 'Excluir os pacotes baixados após a instalação bem-sucedida' (ativada por padrão; desativar grava -keepdownloads em sdio.cfg).
+- Download torrent ajustado (mais conexões, fila de disco maior, hash paralelo, todos os trackers/tiers) e choker corrigido.
+- Download corrigido: o torrent pausava sozinho no meio (ficava por instantes 'sem nada a baixar' ao marcar os arquivos e um alerta antigo pausava o download já retomado); com isso a instalação seguia sem o pacote e falhava. Prioridades agora são aplicadas de uma vez.
+- Exclusão após instalar agora apaga o pacote que realmente foi usado (pasta drivers) e registra a versão em drivers\_installed_packs.txt, para o pacote não voltar como 'atualização disponível' na janela Atualizações.
+- Índice torrent salvo é mantido se o download do índice falhar (antes era apagado e a janela Atualizações ficava vazia e sem resposta); 'Iniciar' tenta baixar o índice de novo.
+- Cliques com leve tremida do mouse (>2 px) eram tratados como arrastar a janela e ignorados; agora usa a tolerância do Windows.
+- Porta do torrent: se o Windows (Hyper-V/WSL) reservar a porta configurada, o app usa outra. Antes ficava sem seeds e sem peers.
+- Baixar de novo um pacote já baixado e apagado na mesma sessão funciona (os arquivos são verificados outra vez).
+- Pacotes com nomes parecidos (DP_Camera e DP_Camera_SDIO01) não são mais confundidos: um apagava o outro.
+- Parar durante o download da instalação para o download na hora. Um driver instalado com sucesso não é mais instalado duas vezes.
+- "Só a rede" marca todos os pacotes de rede e os índices. A janela Atualizações usa bem menos CPU.
+- O índice salvo só é trocado por um torrent válido.
+- Decodificadores RAR do 7-Zip removidos do código (licença com restrição própria; o app usa só 7z).
