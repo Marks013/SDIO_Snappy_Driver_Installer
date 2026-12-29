@@ -1630,6 +1630,7 @@ LRESULT MainWindow_t::WndProcMain(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lP
                 DestroyWindow(hwnd);
             else if(MessageBox(hMain,STR(STR_INST_QUIT_MSG),STR(STR_INST_QUIT_TITLE),MB_YESNO|MB_ICONQUESTION)==IDYES)
             {
+                Log.print_con("Install stopped by the user: window close\n");
                 installmode=MODE_STOPPING;
                 #ifdef USE_TORRENT
                 Updater->pause();
@@ -2386,7 +2387,15 @@ LRESULT MainWindow_t::WndProcField(HWND hwnd,UINT message,WPARAM wParam,LPARAM l
             if(Popup->floating_itembar==SLOT_EXTRACTING)
             {
                 if(installmode==MODE_INSTALLING)
-                    installmode=MODE_STOPPING;
+                {
+                    // the bar also shows the progress, so ask before stopping; the installation may end while asking
+                    if(MessageBox(MainWindow.hMain,STR(STR_INST_QUIT_MSG),STR(STR_INST_QUIT_TITLE),MB_YESNO|MB_ICONQUESTION|MB_DEFBUTTON2)==IDYES&&
+                       installmode==MODE_INSTALLING)
+                    {
+                        Log.print_con("Install stopped by the user: progress bar\n");
+                        installmode=MODE_STOPPING;
+                    }
+                }
                 else if(installmode==MODE_NONE)
                     manager_g->clear();
             }

@@ -295,6 +295,8 @@ unsigned int __stdcall Manager::thread_install(void *arg)
                 // stopped by the user: stop the download too
                 if(installmode==MODE_STOPPING&&!Updater->IsUpdateCompleted())Updater->pause();
                 Log.print_con("{}}}}}}}}}\n");
+                // tells why the wait ended: a stop (mode) or a finished download
+                Log.print_con("Download wait ended: mode %d, complete %d\n",(int)installmode,(int)Updater->IsUpdateCompleted());
             }
             if(installmode==MODE_STOPPING)
             {
@@ -376,6 +378,14 @@ unsigned int __stdcall Manager::thread_install(void *arg)
     // if restore point was selected and failed then abort at this point
     if((restorePointSelected&&restorePointSucceeded)||(!restorePointSelected)||(Settings.flags&FLAG_NOSTOP))
     {
+
+    // one line to explain a run that installed nothing
+    {
+        int marked=0;
+        for(size_t k=RES_SLOTS;k<manager_g->items_list.size();k++)
+            if(manager_g->items_list[k].checked&&manager_g->items_list[k].isactive)marked++;
+        Log.print_con("Install loop: mode %d, %d item(s) marked\n",(int)installmode,marked);
+    }
 
     goaround:
         itembar=&manager_g->items_list[0];

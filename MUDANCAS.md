@@ -24,3 +24,5 @@ Modificações feitas em dezembro de 2026.
 - "Só a rede" marca todos os pacotes de rede e os índices. A janela Atualizações usa bem menos CPU.
 - O índice salvo só é trocado por um torrent válido.
 - Decodificadores RAR do 7-Zip removidos do código (licença com restrição própria; o app usa só 7z).
+- Clicar na barra 'Instalando' agora pede confirmação antes de interromper (antes parava na hora).
+- O log registra quantos itens entraram na instalação e quem a interrompeu.

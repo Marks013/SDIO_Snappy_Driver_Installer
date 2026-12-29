@@ -27,7 +27,7 @@ Os drivers não vêm no pacote. Eles são baixados pela rede torrent do SDIO ori
 
 A lista completa está em [MUDANCAS.md](MUDANCAS.md).
 
-**Estado dos testes:** os downloads foram testados de verdade. A instalação foi testada em modo de simulação. Crie um ponto de restauração antes de instalar drivers.
+**Estado dos testes:** os downloads foram testados de verdade, e a instalação pela internet foi confirmada com um driver de monitor. Os demais testes de instalação foram em modo de simulação. Crie um ponto de restauração antes de instalar drivers.
 
 ## Compilar
 
