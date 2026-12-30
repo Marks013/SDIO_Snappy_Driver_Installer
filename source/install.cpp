@@ -41,6 +41,8 @@ Snappy Driver Installer Origin.  If not, see <http://www.gnu.org/licenses/>.
 #include <SRRestorePtAPI.h> // for RestorePoint
 typedef int (WINAPI *WINAPI5t_SRSetRestorePointW)(PRESTOREPOINTINFOW pRestorePtSpec,PSTATEMGRSTATUS pSMgrStatus);
 #include "device.h"
+#include <fstream>
+#include <map>
 
 // Depend on Win32API
 #include "enum.h"
@@ -208,6 +210,36 @@ void removeextrainfs(wchar_t *inf)
     while(FindNextFile(hFind,&FindFileData)!=0);
 }
 
+// Packs that list a file they do not contain can never be installed. An entry names the pack
+// version, so a newer pack is tried again.
+static std::string BrokenKey(const Hwidmatch *hwidmatch)
+{
+    return WStringToString(hwidmatch->getdrp_packname())+"|"+hwidmatch->getdrp_infpath()+hwidmatch->getdrp_infname();
+}
+
+static std::wstring BrokenFileName()
+{
+    return std::wstring(Settings.drp_dir)+L"\\_broken_drivers.txt";
+}
+
+bool IsBrokenPackage(const Hwidmatch *hwidmatch)
+{
+    std::ifstream in(BrokenFileName());
+    std::string line,key=BrokenKey(hwidmatch);
+    while(std::getline(in,line))
+        if(line==key)return true;
+    return false;
+}
+
+static void AddBrokenPackage(const std::string &key)
+{
+    std::string line;
+    for(std::ifstream in(BrokenFileName());std::getline(in,line);)
+        if(line==key)return;
+    System.CreateDir(Settings.drp_dir);
+    std::ofstream(BrokenFileName(),std::ios::app)<<key<<'\n';
+}
+
 unsigned int __stdcall Manager::thread_install(void *arg)
 {
     UNREFERENCED_PARAMETER(arg);
@@ -223,6 +255,8 @@ unsigned int __stdcall Manager::thread_install(void *arg)
     HINSTANCE hinstLib=nullptr;
     WINAPI5t_SRSetRestorePointW WIN5f_SRSetRestorePointW=nullptr;
     int failed=0,installed=0;
+    std::map<std::wstring,std::pair<int,int>> done;   // driver -> result and reboot flag
+    std::vector<std::string> broken;                  // drivers from incomplete packs
 
     bool restorePointSelected=manager_g->items_list[SLOT_RESTORE_POINT].checked;
 
@@ -411,6 +445,36 @@ unsigned int __stdcall Manager::thread_install(void *arg)
             }
 
             memset(limits,0,sizeof(limits));
+            // Windows updates every device with the same hardware id at once, so the same driver
+            // selected for several devices is installed only one time
+            std::wstring key;
+            if(instflag&INSTALLDRIVERS)
+            {
+                wchar_t k[BUFLEN*2];
+                wsprintf(k,L"%s|%S%S|%S",hwidmatch->getdrp_packname(),hwidmatch->getdrp_infpath(),
+                         hwidmatch->getdrp_infname(),hwidmatch->getdrp_drvHWID());
+                key=k;
+                auto prev=done.find(key);
+                if(prev!=done.end())
+                {
+                    int r=prev->second.first;
+                    Log.print_con("Installing $%04d: same driver as before, result %d reused\n",static_cast<int>(i),r);
+                    if(r==1)
+                    {
+                        installed++;
+                        itembar->install_status=prev->second.second?STR_INST_REBOOT:STR_INST_OK;
+                    }
+                    else
+                    {
+                        failed++;
+                        itembar->val1=r;
+                        itembar->install_status=r==ERROR_FILE_NOT_FOUND?STR_INST_BADPACK:STR_INST_FAILED;
+                    }
+                    itembar->checked=0;
+                    continue;
+                }
+            }
+
             itembar_act=i;
             ar_proceed=0;
             Log.print_con("Installing $%04d\n",i);
@@ -482,7 +546,7 @@ unsigned int __stdcall Manager::thread_install(void *arg)
                 {
                     Log.print_con("Error: %S not found. Download failed or network or storage not available.\n", spec1);
                     itembar->checked=0;
-                    itembar->install_status=STR_INST_FAILED;
+                    itembar->install_status=STR_INST_NOPACK;
                     failedpacks.push_back(hwidmatch->getdrp_packname());
                     failed++;
                 }
@@ -571,6 +635,7 @@ unsigned int __stdcall Manager::thread_install(void *arg)
                 itembar=&manager_g->items_list[itembar_act];
 
                 if(ret==1)installed++;else failed++;
+                if(installmode==MODE_INSTALLING&&!key.empty())done[key]=std::make_pair(ret,needrb);
                 Log.print_con("Ret %d(0x%X),%s,%ld secs\n\n",ret,ret,needrb?"rb":"norb",installtime/1000);
                 if(installmode==MODE_STOPPING)
                 {
@@ -591,6 +656,12 @@ unsigned int __stdcall Manager::thread_install(void *arg)
                         itembar->install_status=STR_INST_FAILED;
                         failedpacks.push_back(hwidmatch->getdrp_packname());
                         itembar->val1=ret;
+                        // the INF is there but Windows misses a file it lists: the pack is incomplete
+                        if(ret==ERROR_FILE_NOT_FOUND&&System.FileExists(inf))
+                        {
+                            itembar->install_status=STR_INST_BADPACK;
+                            broken.push_back(BrokenKey(hwidmatch));
+                        }
                         Log.print_err("ERROR: installation failed\n");
                     }
 
@@ -634,6 +705,9 @@ unsigned int __stdcall Manager::thread_install(void *arg)
             if(CRITICAL_SECTION_ACTIVE)EnterCriticalSection(&sync);
         }
     }
+
+    if(!broken.empty()&&installed>0)    // if nothing installed the fault is probably not in the packs
+        for(const std::string &k:broken)AddBrokenPackage(k);
 
     // Installation completed by this point
     wsprintf(buf,L"%ws\\SetupAPI.dev.log",manager_g->matcher->getState()->textas.getw(manager_g->matcher->getState()->getWindir()));

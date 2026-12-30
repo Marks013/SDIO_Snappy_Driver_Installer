@@ -357,6 +357,8 @@ int itembar_t::box_status()
 
                 case STR_INST_STOPPING:
                 case STR_INST_FAILED:
+                case STR_INST_NOPACK:
+                case STR_INST_BADPACK:
                 case STR_EXTR_FAILED:
                     return BOX_DRVITEM_DE;
 
@@ -1320,7 +1322,7 @@ void Manager::selectall()
         itembar->checked=0;
         if(itembar->isactive&&group!=itembar->index&&itembar->hwidmatch&&(itembar->first&2)==0)
         {
-            if(itembar->install_status==0)itembar->checked=1;
+            if(itembar->install_status==0&&!IsBrokenPackage(itembar->hwidmatch))itembar->checked=1;
             group=itembar->index;
         }
     }
@@ -1736,6 +1738,11 @@ int Manager::drawitem(Canvas &canvas,size_t index,int ofsy,int zone,int cutoff)
                 itembar->str_status(bufw);
                 switch(itembar->install_status)
                 {
+                    case STR_INST_NOPACK:
+                    case STR_INST_BADPACK:
+                        wsprintf(bufw,L"%s",STR(itembar->install_status));
+                        break;
+
                     case STR_INST_FAILED:
                     case STR_EXTR_FAILED:
                         wsprintf(bufw,L"%s %X",STR(itembar->install_status),static_cast<unsigned>(itembar->val1));

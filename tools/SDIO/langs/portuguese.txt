@@ -244,6 +244,8 @@ STR_INST_INSTALL              = "A instalar... (etapa 2 de 2)"
 STR_INST_OK                   = "Instalado com sucesso"
 STR_INST_REBOOT               = "Instalado com sucesso (reinialização do sistema necessária)"
 STR_INST_FAILED               = "A instalação falhou, erro"
+STR_INST_NOPACK               = "Falhou: pacote não descarregado"
+STR_INST_BADPACK              = "Falhou: pacote incompleto"
 
 STR_INST_INSTALLING           = "A instalar..."
 STR_INST_COMPLITED            = "Instalação terminada"

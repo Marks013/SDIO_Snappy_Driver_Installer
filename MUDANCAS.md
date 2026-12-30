@@ -27,3 +27,6 @@ Modificações feitas em dezembro de 2026.
 - Clicar na barra 'Instalando' agora pede confirmação antes de interromper (antes parava na hora).
 - O log registra quantos itens entraram na instalação e quem a interrompeu.
 - O contador de MB baixados subia e descia: somava blocos ainda não conferidos, descartados quando chegavam corrompidos. Agora mostra só o que já foi conferido.
+- O mesmo driver marcado para vários dispositivos é instalado uma só vez (antes repetia a instalação inteira para cada um).
+- Pacote de driver incompleto é identificado e não volta a ser marcado por 'Selecionar tudo' (lista em drivers\_broken_drivers.txt).
+- Pacote que não foi baixado mostra essa mensagem, em vez de 'erro 0'.

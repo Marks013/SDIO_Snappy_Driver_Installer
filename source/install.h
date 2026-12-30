@@ -41,4 +41,8 @@ void driver_install(wchar_t *hwid,const wchar_t *inf,int *ret,int *needrb);
 void removeextrainfs(wchar_t *inf);
 void save_wndinfo();
 
+// drivers whose pack turned out to be incomplete are not checked again by "select all"
+class Hwidmatch;
+bool IsBrokenPackage(const Hwidmatch *hwidmatch);
+
 #endif

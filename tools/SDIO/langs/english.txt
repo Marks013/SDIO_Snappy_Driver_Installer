@@ -244,6 +244,8 @@ STR_INST_INSTALL              = "Installing... (stage 2 of 2)"
 STR_INST_OK                   = "Successfully installed"
 STR_INST_REBOOT               = "Successfully installed (system restart required)"
 STR_INST_FAILED               = "Failed to install, error "
+STR_INST_NOPACK               = "Failed: pack not downloaded"
+STR_INST_BADPACK              = "Failed: incomplete driver pack"
 
 STR_INST_INSTALLING           = "Installing... "
 STR_INST_COMPLITED            = "Installation completed"
