@@ -1322,7 +1322,9 @@ void Manager::selectall()
         itembar->checked=0;
         if(itembar->isactive&&group!=itembar->index&&itembar->hwidmatch&&(itembar->first&2)==0)
         {
-            if(itembar->install_status==0&&!IsBrokenPackage(itembar->hwidmatch))itembar->checked=1;
+            // Alternative A2DP is paid software with a trial period: only checked by hand
+            if(itembar->install_status==0&&!IsBrokenPackage(itembar->hwidmatch)&&
+               !StrStrIA(itembar->hwidmatch->getdrp_infname(),"alta2dp"))itembar->checked=1;
             group=itembar->index;
         }
     }

@@ -246,6 +246,10 @@ STR_INST_REBOOT               = "Instalado com sucesso (reinialização do siste
 STR_INST_FAILED               = "A instalação falhou, erro"
 STR_INST_NOPACK               = "Falhou: pacote não descarregado"
 STR_INST_BADPACK              = "Falhou: pacote incompleto"
+STR_LICENSE_TITLE             = "Licença do Snappy Driver Installer Origin"
+STR_LICENSE_INTRO             = "Leia o contrato de licença com atenção antes de utilizar este programa."
+STR_LICENSE_ACCEPT            = "&Aceitar"
+STR_LICENSE_DECLINE           = "&Recusar"
 
 STR_INST_INSTALLING           = "A instalar..."
 STR_INST_COMPLITED            = "Instalação terminada"

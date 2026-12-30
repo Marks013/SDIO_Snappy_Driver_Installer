@@ -221,6 +221,19 @@ int WINAPI WinMain(HINSTANCE hInst,HINSTANCE hPrevInst,LPSTR pStr,int nCmd)
 
     // Load settings
     init_CLIParam();
+    // started from another folder: without this the settings next to the program are not found,
+    // so it opens in English, without the theme, and creates its folders wherever it was called from
+    if(GetFileAttributesW(L"sdio.cfg")==INVALID_FILE_ATTRIBUTES)
+    {
+        wchar_t dir[MAX_PATH];
+        DWORD len=GetModuleFileNameW(nullptr,dir,MAX_PATH);
+        if(len&&len<MAX_PATH&&wcsrchr(dir,L'\\'))
+        {
+            *wcsrchr(dir,L'\\')=0;
+            std::wstring cfg=std::wstring(dir)+L"\\sdio.cfg";
+            if(GetFileAttributesW(cfg.c_str())!=INVALID_FILE_ATTRIBUTES)SetCurrentDirectoryW(dir);
+        }
+    }
     if(!Settings.load_cfg_switch(GetCommandLineW()))
         Settings.load(L"sdio.cfg");
 
@@ -485,6 +498,8 @@ void MainWindow_t::MainLoop(int nCmd)
     // first time license dialog
     if(!Settings.license)
     {
+        // the language is queued by WM_CREATE: load it now, or this window shows in English
+        SendMessage(hMain,WM_UPDATELANG,0,0);
         DialogBox(ghInst,MAKEINTRESOURCE(IDD_DIALOG1),MainWindow.hMain,(DLGPROC)LicenseProcedure);
         // just pressed ok on license dialog, enable updates notifications
         // will be saved to cfg as 1

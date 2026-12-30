@@ -65,8 +65,16 @@ INT_PTR CALLBACK LicenseProcedure(HWND hwnd,UINT Message,WPARAM wParam,LPARAM lP
             hEditBox=GetDlgItem(hwnd,IDC_EDIT1);
             SetWindowTextA(hEditBox,s);
             SendMessage(hEditBox,EM_SETREADONLY,1,0);
-            // only show decline button on startup
-            if(GetParent(hwnd))
+            // the license itself stays in English, the window around it is translated
+            if(*STR(STR_LICENSE_ACCEPT))
+            {
+                SetWindowText(hwnd,STR(STR_LICENSE_TITLE));
+                SetDlgItemText(hwnd,IDC_LICENSE_INTRO,STR(STR_LICENSE_INTRO));
+                SetDlgItemText(hwnd,IDOK,STR(STR_LICENSE_ACCEPT));
+                SetDlgItemText(hwnd,IDCANCEL,STR(STR_LICENSE_DECLINE));
+            }
+            // only show decline button on startup, while the license was not accepted yet
+            if(Settings.license)
             {
                 ShowWindow(GetDlgItem(hwnd,IDCANCEL),SW_HIDE);
                 SetFocus(GetDlgItem(hwnd,IDOK));

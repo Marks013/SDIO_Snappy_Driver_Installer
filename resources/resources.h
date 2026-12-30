@@ -58,6 +58,7 @@ Snappy Driver Installer Origin.  If not, see <http://www.gnu.org/licenses/>.
 // License
 #define IDC_EDIT1     304
 #define IDACCEPT      305
+#define IDC_LICENSE_INTRO 299
 
 // Update dialog
 #define ID_UPD_LIST        309

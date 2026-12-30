@@ -246,6 +246,10 @@ STR_INST_REBOOT               = "Successfully installed (system restart required
 STR_INST_FAILED               = "Failed to install, error "
 STR_INST_NOPACK               = "Failed: pack not downloaded"
 STR_INST_BADPACK              = "Failed: incomplete driver pack"
+STR_LICENSE_TITLE             = "Snappy Driver Installer Origin License"
+STR_LICENSE_INTRO             = "Please read the following License Agreement carefully before using this program."
+STR_LICENSE_ACCEPT            = "&Accept"
+STR_LICENSE_DECLINE           = "&Decline"
 
 STR_INST_INSTALLING           = "Installing... "
 STR_INST_COMPLITED            = "Installation completed"

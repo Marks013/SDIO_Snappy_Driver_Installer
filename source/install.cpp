@@ -540,7 +540,7 @@ unsigned int __stdcall Manager::thread_install(void *arg)
                 if(hwidmatch->getdrp_packontorrent())
                     FileOk=System.FileAvailable(spec1,3,1);
                 else
-                    FileOk=System.FileAvailable(spec1,20,5);
+                    FileOk=System.IsCwdNetworkDrive()?System.FileAvailable(spec1,20,5):System.FileAvailable(spec1,3,1);
                 #endif // USE_TORRENT
                 if(!FileOk)
                 {

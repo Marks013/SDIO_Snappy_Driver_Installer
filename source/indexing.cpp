@@ -541,7 +541,8 @@ void Collection::loadOnlineIndexes()
     WIN32_FIND_DATA FindFileData;
     HANDLE hFind=FindFirstFile(buf.Get(),&FindFileData);
 
-    while(FindNextFile(hFind,&FindFileData)!=0)
+    if(hFind==INVALID_HANDLE_VALUE)return;
+    do
     {
         wchar_t filename[BUFLEN];
         wsprintf(filename,L"%ws",FindFileData.cFileName);
@@ -557,7 +558,7 @@ void Collection::loadOnlineIndexes()
 
         driverpack_list.push_back(Driverpack(driverpack_dir,filename,this));
         driverpack_list.back().loadindex();
-    }
+    }while(FindNextFile(hFind,&FindFileData)!=0);
     FindClose(hFind);
 }
 

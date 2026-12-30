@@ -30,3 +30,11 @@ Modificações feitas em dezembro de 2026.
 - O mesmo driver marcado para vários dispositivos é instalado uma só vez (antes repetia a instalação inteira para cada um).
 - Pacote de driver incompleto é identificado e não volta a ser marcado por 'Selecionar tudo' (lista em drivers\_broken_drivers.txt).
 - Pacote que não foi baixado mostra essa mensagem, em vez de 'erro 0'.
+- Aberto a partir de outra pasta, o programa agora acha as configurações ao lado dele (antes abria em inglês, sem tema, e criava pastas onde fosse chamado).
+- O primeiro índice online da lista era sempre ignorado, e os drivers dele não eram oferecidos.
+- A janela de licença, na primeira abertura, segue o idioma escolhido (o texto da licença continua em inglês).
+- O botão de recusar a licença volta a aparecer na primeira abertura.
+- Pacote ausente é informado em poucos segundos (antes esperava 100 s; em pasta de rede a espera longa continua).
+- 'Selecionar tudo' não marca o Alternative A2DP (Luculent), que é pago com período de teste. Continua podendo ser marcado à mão.
+
+**Ainda sem correção:** o download pode ficar um tempo parado perto do fim, à espera dos últimos pedaços; e alguns blocos chegam corrompidos do torrent e são baixados de novo.
