@@ -26,3 +26,4 @@ Modificações feitas em dezembro de 2026.
 - Decodificadores RAR do 7-Zip removidos do código (licença com restrição própria; o app usa só 7z).
 - Clicar na barra 'Instalando' agora pede confirmação antes de interromper (antes parava na hora).
 - O log registra quantos itens entraram na instalação e quem a interrompeu.
+- O contador de MB baixados subia e descia: somava blocos ainda não conferidos, descartados quando chegavam corrompidos. Agora mostra só o que já foi conferido.

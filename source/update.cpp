@@ -1103,6 +1103,13 @@ int UpdateDialog_t::setCheckboxes()
     return ret;
 }
 
+// Status for the progress shown on screen: only verified pieces. Partly downloaded blocks are thrown
+// away when their piece fails the hash check, which made the MB count go up and down.
+static libtorrent::torrent_status VerifiedStatus(const libtorrent::torrent_handle &h)
+{
+    return h.status(libtorrent::status_flags_t::all()&~libtorrent::torrent_handle::query_accurate_download_counters);
+}
+
 // Applies the file priorities with one call. A pack that was downloaded in this session and then
 // moved or deleted is still "complete" for libtorrent: check the files again or it is never fetched.
 static void ApplyPriorities(libtorrent::torrent_handle &h,const libtorrent::file_storage &fs,
@@ -1742,7 +1749,7 @@ void UpdateDialog_t::UpdatePromptMessage()
 
     if(TorrentIsValid)
     {
-        lt::torrent_status st=CurrentTorrent.status();
+        lt::torrent_status st=VerifiedStatus(CurrentTorrent);
 
         // used in WM_CTLCOLORSTATIC
         PromptColor=D_C(DRVITEM_TEXT1_COLOR_IU);
@@ -1870,7 +1877,7 @@ void UpdateDialog_t::UpdateTorrentStats()
         return;
 
     // torrent progress is 0 - 1.0
-    lt::torrent_status st=CurrentTorrent.status();
+    lt::torrent_status st=VerifiedStatus(CurrentTorrent);
     int perc=static_cast<int>(st.progress*100);
 
     state=Updater->TorrentStateStr(st.state);
@@ -2506,7 +2513,7 @@ void UpdaterImp::ShowPopup(Canvas &canvas)
 
     td.y=D_X(POPUP_OFSY);
 
-    torrent_status st=CurrentTorrent.status();
+    torrent_status st=VerifiedStatus(CurrentTorrent);
 
     format_size(num1,st.total_wanted_done,0);
     format_size(num2,st.total_wanted,0);
@@ -2669,7 +2676,7 @@ void UpdaterImp::ShowProgress(wchar_t *buf)
 
     wchar_t num1[BUFLEN],num2[BUFLEN],num3[BUFLEN],num4[BUFLEN];
 
-    torrent_status st=Torrents[activetorrent].handle.status();
+    torrent_status st=VerifiedStatus(Torrents[activetorrent].handle);
     int perc=static_cast<int>(st.progress*100);
 
     format_size(num1,st.total_wanted_done,0);
