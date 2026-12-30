@@ -8,7 +8,7 @@ O SDIO é de **Glenn Delahoy** e deriva do Snappy Driver Installer, de **BadPoin
 
 ## Baixar e usar
 
-1. Baixe o `SDI_Custom_r899.zip` na página de [Releases](https://github.com/Marks013/SDIO_Snappy_Driver_Installer/releases/latest).
+1. Baixe o `SDI_Custom_r900.zip` na página de [Releases](https://github.com/Marks013/SDIO_Snappy_Driver_Installer/releases/latest).
 2. Extraia tudo para uma pasta.
 3. Abra `SDI_x64R.exe`. Ele pede permissão de administrador, necessária para instalar drivers.
 4. Use o botão **Atualizações** para baixar os índices e os pacotes de drivers.

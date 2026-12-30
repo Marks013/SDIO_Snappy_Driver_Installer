@@ -40,6 +40,7 @@ Modificações feitas em dezembro de 2026.
 - Driver BattMon: o pacote vem sem um arquivo que o catálogo dele lista. A pasta tools\SDIO\extras traz o WdfCoInstaller01009.dll da Microsoft, copiado para junto do .inf antes de instalar.
 - 'Selecionar tudo' não marca o BattMon (Luculent); ele continua podendo ser marcado à mão.
 - Links do site do autor original retirados das telas, dos arquivos de idioma e da documentação. Créditos e licença mantidos.
-- Versão r899, de 29/12/2026.
+- Versão r900, de 29/12/2026.
+- O zip traz os arquivos direto na raiz, sem uma pasta `SDI_Custom` dentro.
 
 **Download, sem correção no programa:** parte das peças chega corrompida de outros usuários da rede torrent (também acontece sem o servidor web). O programa confere, baixa de novo e bloqueia quem enviou, e isso às vezes atrasa o final.
