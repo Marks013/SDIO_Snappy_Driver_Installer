@@ -56,8 +56,6 @@ extern HBRUSH g_hbrDlgBackground; // main.cpp
 INT_PTR CALLBACK WelcomeProcedure(HWND hwnd,UINT msg,WPARAM wParam,LPARAM lParam)
 {
     HWND Ctl1;
-    HWND Ctl2;
-//    HWND Ctl3;
     HWND Ctl4;
 
     switch (msg)
@@ -78,18 +76,6 @@ INT_PTR CALLBACK WelcomeProcedure(HWND hwnd,UINT msg,WPARAM wParam,LPARAM lParam
         // set focus to first button
         SetFocus(GetDlgItem(hwnd,IDD_WELC_BUTTON1));
         return TRUE;
-
-    case WM_SETCURSOR:
-        // 2 hyperlinks
-        if ((LOWORD(lParam)==HTCLIENT) &&
-            ((GetDlgCtrlID((HWND)wParam) == IDD_WELC_LINK1)||
-             (GetDlgCtrlID((HWND)wParam) == IDD_WELC_LINK2)))
-        {
-            SetCursor(LoadCursor(nullptr, IDC_HAND));
-            SetWindowLongPtr(hwnd, DWLP_MSGRESULT, TRUE);
-            return true;
-        }
-        break;
 
     case WM_COMMAND:
         switch(wParam)
@@ -124,9 +110,6 @@ INT_PTR CALLBACK WelcomeProcedure(HWND hwnd,UINT msg,WPARAM wParam,LPARAM lParam
                 Updater->WelcomeDownloadIndexes();
                 #endif
                 return TRUE;
-            case IDD_WELC_LINK1:
-                System.run_command(L"open",WEB_HOMEPAGE,SW_SHOWNORMAL,0);
-                break;
             default:
                 break;
         }
@@ -136,8 +119,6 @@ INT_PTR CALLBACK WelcomeProcedure(HWND hwnd,UINT msg,WPARAM wParam,LPARAM lParam
         {
             // modify the fonts for colours and bold and size etc
             Ctl1=GetDlgItem(hwnd,IDD_WELC_TITLE);
-            Ctl2=GetDlgItem(hwnd,IDD_WELC_LINK1);
-            //Ctl3=GetDlgItem(hwnd,IDD_WELC_LINK2);
             Ctl4=GetDlgItem(hwnd,IDD_WELC_SUBTITLE);
             HDC hdcStatic=(HDC)wParam;
 
@@ -158,16 +139,6 @@ INT_PTR CALLBACK WelcomeProcedure(HWND hwnd,UINT msg,WPARAM wParam,LPARAM lParam
                                              ANSI_CHARSET,OUT_DEVICE_PRECIS,CLIP_MASK,
                                              ANTIALIASED_QUALITY,DEFAULT_PITCH,
                                              L"Tahoma");
-                SelectObject(hdcStatic,hFont);
-            }
-            else if((HWND)lParam==Ctl2)
-            {
-                HFONT hFont = CreateFont(18,0,0,0,750,
-                                             FALSE,FALSE,FALSE,
-                                             ANSI_CHARSET,OUT_DEVICE_PRECIS,CLIP_MASK,
-                                             ANTIALIASED_QUALITY,DEFAULT_PITCH,
-                                             L"MS Shell Dlg");
-                SetTextColor(hdcStatic, RGB(0,0,255));
                 SelectObject(hdcStatic,hFont);
             }
 

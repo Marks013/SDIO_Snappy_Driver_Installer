@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "Joseph Salazar"
 
 STR_LANG_NAME                 = "Català"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "Seleccioneu les darreres actualitzacions dels p
 STR_TOOLS                     = "Eines"
 STR_TOOLS_H                   = "Dreceres a les eines de Windows"
 STR_OPENLOGS                  = "Obrir els logs"
-STR_OPENLOGS_H                = "Obrir la carpeta que conté els logs i instantànies.\n\nPots enviar els logs a l'equip de desenvolupament anant a www.sdi-tool.org a la pàgina de suport.\n\nLes instantànies són utilitzades per ajudar remotament als usuaris a escollir els controladors correctes."
+STR_OPENLOGS_H                = "Obrir la carpeta que conté els logs i instantànies.\n\nLes instantànies són utilitzades per ajudar remotament als usuaris a escollir els controladors correctes."
 STR_SNAPSHOT                  = "Carregant l'instantània..."
 STR_SNAPSHOT_H                = "Carregar una instantània d'un altre sistema.\n\nLes instantànies es creen automàticament dintre de la carpeta dels logs. Contenen informació dels dispositius, controladors, versió Windows, bateria i monitors.\n\nNo contenen informació de paquets de controladors del sistema remot.\n\nLlavors, carregant les instantànies permet l'emulació del sistema remot però es fa la recerca dintre dels paquets locals de controladors."
 STR_EXTRACT                   = "Extreure a..."

@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "Marius Stauga"
 
 STR_LANG_NAME                 = "Lietuvių"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "Pasirinkite naujausius tvarkykles paketų atnau
 STR_TOOLS                     = "Įrankiai"
 STR_TOOLS_H                   = "Windows" įrankių nuorodos"
 STR_OPENLOGS                  = "Atidaryti žurnalus"
-STR_OPENLOGS_H                = "Atidarykite aplanką, kuriame yra žurnalų ir momentinės nuotraukos.\n\nGalite pateikti žurnalo failus kūrėjui, apsilankant www.sdi-tool.org ir nuėjus į palaikymo puslapį.\n\nMomentinės nuotraukos gali būti naudojamos nuotoliniu būdu padėti naudotojams išsirinkti tinkamas tvarkykles."
+STR_OPENLOGS_H                = "Atidarykite aplanką, kuriame yra žurnalų ir momentinės nuotraukos.\n\nMomentinės nuotraukos gali būti naudojamos nuotoliniu būdu padėti naudotojams išsirinkti tinkamas tvarkykles."
 STR_SNAPSHOT                  = "Įkelti momentinę nuotrauką…"
 STR_SNAPSHOT_H                = "Įkelti momentinę nuotrauką iš kitos sistemos.\n\nMomentinės nuotraukos automatiškai kuriamos žurnalo aplanke. Juose pateikiama informacija apie įrenginius, tvarkykles, Windows versiją, bateriją ir monitorius.\n\nMomentinės nuotraukos nesaugo informacijos apie driver pack kitose sistemose.\n\nTaigi,  įkeliant momentines nuotraukas galima imituoti kitą sistemą, tačiau tvarkyklės yra ieškomos vietiniuosese driverpacks."
 STR_EXTRACT                   = "Išskleisti į…"

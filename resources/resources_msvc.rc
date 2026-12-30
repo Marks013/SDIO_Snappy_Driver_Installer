@@ -295,10 +295,9 @@ BEGIN
     DEFPUSHBUTTON "&OK", IDOK, 322, 256, 51, 28
     CONTROL IDB_LOGO,IDC_STATIC,WC_STATIC,SS_BITMAP,10,7, 32, 32
     LTEXT   "Snappy Driver Installer Origin",IDD_ABOUT_T1,115,4,255,60,SS_LEFT
-    LTEXT   "(C) Copyright 2026\nVersion 2.0.10.898\nBuild Date: 19 Dec 2026\nCUSTOM BUILD r898", IDD_ABOUT_T2, 115,24,255,60,SS_LEFT
-    LTEXT   "Home Page: www.glenn.delahoy.com/snappy-driver-installer-origin",IDD_ABOUT_T8,115,57,240,10,SS_LEFT|SS_NOTIFY
+    LTEXT   "(C) Copyright 2026\nVersion 2.0.10.899\nBuild Date: 29 Dec 2026\nCUSTOM BUILD r899", IDD_ABOUT_T2, 115,24,255,60,SS_LEFT
     LTEXT   "Developers:",IDD_ABOUT_T3,10,97,360,30,SS_LEFT
-    LTEXT   "BadPointer, Glenn Delahoy",-1,70,97,360,30,SS_LEFT
+    LTEXT   "BadPointer, Glenn Delahoy",-1,100,97,300,30,SS_LEFT
     LTEXT   "GNU General Public License",IDD_ABOUT_T4,10,116,360,12,SS_LEFT
     LTEXT   ""
             ,IDD_ABOUT_T5,10,124,360,60,SS_LEFT
@@ -318,8 +317,7 @@ CAPTION "Welcome"
 BEGIN
     CONTROL IDB_LOGO,IDC_STATIC,WC_STATIC,SS_BITMAP,5,5, 32, 32
     LTEXT   "Snappy Driver Installer Origin",IDD_WELC_TITLE,95,4,300,90,SS_LEFT
-    LTEXT   "(C) Copyright 2026\nVersion 2.0.10.898\nBuild Date: 19 Dec 2026\nCUSTOM BUILD r898", IDD_WELC_TEXT, 95,24,250,90,SS_LEFT
-    LTEXT   "Home Page: www.snappy-driver-installer.org",IDD_WELC_LINK1,95,57,200,10,SS_LEFT|SS_NOTIFY
+    LTEXT   "(C) Copyright 2026\nVersion 2.0.10.899\nBuild Date: 29 Dec 2026\nCUSTOM BUILD r899", IDD_WELC_TEXT, 95,24,250,90,SS_LEFT
     LTEXT   "Welcome To Snappy Driver Installer Origin"
             ,IDD_WELC_SUBTITLE,34,84,384,44,SS_LEFT
     LTEXT   "Before you can begin, you'll need to download driver packs or indexes. Select one of the following options to start downloading. The Updates bar will keep you apprised ofthe download status."

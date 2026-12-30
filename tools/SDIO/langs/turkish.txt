@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "X-FoRcE, Kabaqtepeli"
 
 STR_LANG_NAME                 = "Türkçe"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "En son sürücü paketleri güncelleştirmeleri
 STR_TOOLS                     = "Araçlar"
 STR_TOOLS_H                   = "Windows araçlarına kısayollar"
 STR_OPENLOGS                  = "Günlük klasörünü aç"
-STR_OPENLOGS_H                = "Günlük ve anlık görüntü dosyalarını içeren klasörü açar.\n\nGünlük dosyalarını geliştiricilere www.sdi-tool.org sitesinde yer alan support sayfasından gönderebilirsiniz.\n\nAnlık görüntüler kullanıcıların uzaktan doğru sürücüleri alabilmelerini sağlamak için kullanılacaktır."
+STR_OPENLOGS_H                = "Günlük ve anlık görüntü dosyalarını içeren klasörü açar.\n\nAnlık görüntüler kullanıcıların uzaktan doğru sürücüleri alabilmelerini sağlamak için kullanılacaktır."
 STR_SNAPSHOT                  = "Anlık görüntü yükle..."
 STR_SNAPSHOT_H                = "Anlık görüntüyü başka bir sisteme yükle.\n\nAnlık görüntüler otomatik olarak günlük klasöründe oluşturulur. Aygıtlar, sürücüler, Windows sürümü, pil ve monitörler hakkında bilgiler içerir. \n\nAnlık görüntüler uzak sistemdeki sürücü paketleri hakkında bilgi içermez.\n\nAyrıca anlık görüntü yükleme, uzaktaki emülasyonu sağlar ancak sürücüler yerel sürücü paketlerinde aranır."
 STR_EXTRACT                   = "Şuraya çıkart..."

@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "LaMoLa"
 
 STR_LANG_NAME                 = "Magyar"

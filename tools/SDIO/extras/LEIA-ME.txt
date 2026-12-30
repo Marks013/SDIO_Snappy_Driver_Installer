@@ -1,0 +1,6 @@
+Arquivos que faltam em alguns pacotes de drivers. O programa os copia para junto do .inf antes de instalar;
+o Windows ainda confere cada um contra o catalogo assinado do driver.
+
+WdfCoInstaller01009.dll (x64, versao 1.9.7600.16385): arquivo da Microsoft, assinado por ela,
+redistribuivel junto com pacotes de driver nos termos do Windows Driver Kit.
+Nao faz parte do projeto e nao esta coberto pela licenca GPL.

@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "別翻譯它，在這留下你的名字。"
 
 STR_LANG_NAME                 = "正體中文"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "選擇最新的驅動程式包更新"
 STR_TOOLS                     = "工具"
 STR_TOOLS_H                   = "Windows工具的快捷方式"
 STR_OPENLOGS                  = "開啟紀錄檔"
-STR_OPENLOGS_H                = "開啟有紀錄與快照的資料夾\n\n你可以前往www.sdi-tool.org並打開支援頁以上傳紀錄檔\n\n截圖可方便社群幫助你選擇正確的驅動程式"
+STR_OPENLOGS_H                = "開啟有紀錄與快照的資料夾\n\n截圖可方便社群幫助你選擇正確的驅動程式"
 STR_SNAPSHOT                  = "讀取快照…"
 STR_SNAPSHOT_H                = "讀取另一系統的快照\n\n快照會自動儲存於紀錄資料夾中，其中包含關於裝置、驅動程式、Windows版本、電池及顯示器等資訊。\n\n快照並不包含來自遠端系統的驅動包資訊\n\n因此，讀取快照可以模擬遠端系統之驅動狀態，但驅動程式必須從本地電腦提供"
 STR_EXTRACT                   = "解壓至…"

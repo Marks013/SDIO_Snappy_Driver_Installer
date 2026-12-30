@@ -216,4 +216,3 @@ Snappy Driver Installer Origin.  If not, see <http://www.gnu.org/licenses/>.
 #define IDC_TRANSL_COPYCLIP   1011
 #define IDC_TRANSL_CLEAR      1012
 
-#define WEB_HOMEPAGE    L"www.glenn.delahoy.com/snappy-driver-installer-origin"

@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "Mihai Pasare"
 
 STR_LANG_NAME                 = "Română"

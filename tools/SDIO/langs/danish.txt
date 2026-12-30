@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "Rudy Alex Kohn / Tskalshoej"
 
 STR_LANG_NAME                 = "Dansk"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "Vælg de nyeste driverpakker opdateringer"
 STR_TOOLS                     = "Værktøj"
 STR_TOOLS_H                   = "Genveje til Windows-værktøjer"
 STR_OPENLOGS                  = "Åben logs"
-STR_OPENLOGS_H                = "Åben mappen der indeholder logs og øjebliksbilleder.\n\nDu kan indsende log filer til udvikleren ved at gå ind på www.sdi-tool.org og gå ind på support siden.\n\nØjebliksbilleder kan bruges til fjernhjælp overfor brugere til at vælge de korrekte drivere."
+STR_OPENLOGS_H                = "Åben mappen der indeholder logs og øjebliksbilleder.\n\nØjebliksbilleder kan bruges til fjernhjælp overfor brugere til at vælge de korrekte drivere."
 STR_SNAPSHOT                  = "Indlæs øjebliksbillede..."
 STR_SNAPSHOT_H                = "Indlæs et øjebliksbillede fra et andet system.\n\nØjebliksbilleder er oprettet automatisk i log-mappen. De indeholder information omkring enheder, drivere, Windows version, batteri og skærme.\n\nØjebliksbilleder indeholder ikke information omkring driverpakker på fjernsystemet.\n\nDerfor tillader indlæsning af øjebliksbilleder emulation af fjernsystemet men der vil kun blive søgt efter drivere i de lokale driverpakker."
 STR_EXTRACT                   = "Udpak til..."

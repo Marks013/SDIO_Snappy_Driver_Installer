@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "theFULL, Edefex, DanKillah"
 
 STR_LANG_NAME                 = "Español"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "Seleccione las últimas actualizaciones de paqu
 STR_TOOLS                     = "Herramientas"
 STR_TOOLS_H                   = "Accesos directos a herramientas de Windows"
 STR_OPENLOGS                  = "Abrir registros"
-STR_OPENLOGS_H                = "Abre la carpeta que contiene los registros e instantáneas.\n\nSe puede enviar archivos de registros al desarrollador en la página www.sdi-tool.org y yendo a la página de soporte.\n\nLas imágenes instantáneas pueden ser utilizadas para ayudar en forma remota a los usuarios a elegir controladores correctos."
+STR_OPENLOGS_H                = "Abre la carpeta que contiene los registros e instantáneas.\n\nLas imágenes instantáneas pueden ser utilizadas para ayudar en forma remota a los usuarios a elegir controladores correctos."
 STR_SNAPSHOT                  = "Cargar instantánea..."
 STR_SNAPSHOT_H                = "Carga una instantánea de otro sistema.\n\nLas imágenes instantáneas se crean automáticamente en la carpeta de registro. Contienen información sobre los dispositivos, los controladores, la versión de Windows, la batería y los monitores.\n\nLas imágenes instantáneas no contienen información sobre Driver Packs en el sistema remoto.\n\nPor lo tanto, la carga de una imagen instantánea permite la emulación del sistema remoto pero los controladores están siendo buscados en DriverPacks locales."
 STR_EXTRACT                   = "Extraer en..."

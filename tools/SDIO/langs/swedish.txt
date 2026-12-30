@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "Hugga Bugga, Star, Krigsholm"
 
 STR_LANG_NAME                 = "Svenska"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "Välj de senaste drivrutinsuppdateringarna"
 STR_TOOLS                     = "Verktyg"
 STR_TOOLS_H                   = "Genvägar till Windows-verktyg"
 STR_OPENLOGS                  = "Öppna loggar"
-STR_OPENLOGS_H                = "Öppna mappen som innehåller loggar och ögonblicksbilder.\n\nDu kan skicka loggfiler till utvecklaren genom att öppna www.sdi-tool.org och gå till supportsidan.\n\nÖgonblicksbilder kan användas för att fjärrhjälpa användare att välja rätt drivrutiner."
+STR_OPENLOGS_H                = "Öppna mappen som innehåller loggar och ögonblicksbilder.\n\nÖgonblicksbilder kan användas för att fjärrhjälpa användare att välja rätt drivrutiner."
 STR_SNAPSHOT                  = "Ladda ögonblicksbild..."
 STR_SNAPSHOT_H                = "Ladda en ögonblicksbild av ett annat system.\n\nÖgonblicksbild skapas automatiskt i loggmappen.\nDe innehåller information om enheter, drivrutiner, Windows-versionen, batteri och bildskärmar.\n\nÖgonblicksbilden innehåller inte uppgifter om drivrutinpaket på fjärrsystemet .\n\nDetta betyder att laddad ögonblicksbild tillåter emulering av fjärrsystemet, men drivrutinerna genomsöks i lokala drivrutinpaket."
 STR_EXTRACT                   = "Extrahera till..."

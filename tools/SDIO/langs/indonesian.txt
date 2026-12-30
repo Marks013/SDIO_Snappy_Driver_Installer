@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "GugiCH"
 
 STR_LANG_NAME                 = "Bahasa Indonesia"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "Pilih pembaruan paket driver terbaru"
 STR_TOOLS                     = "Alat"
 STR_TOOLS_H                   = "Pintasan ke alat Windows"
 STR_OPENLOGS                  = "Buka logs"
-STR_OPENLOGS_H                = "Buka folder yang berisi log dan snapshot.\n\nAnda bisa mengirimkan file log untuk pengembang dengan cara membuka www.sdi-tool.org dan kunjungi halaman dukungan.\n\nSnapshot dapat digunakan secara remote untuk membantu pengguna memilih driver yang benar."
+STR_OPENLOGS_H                = "Buka folder yang berisi log dan snapshot.\n\nSnapshot dapat digunakan secara remote untuk membantu pengguna memilih driver yang benar."
 STR_SNAPSHOT                  = "Muat snapshot..."
 STR_SNAPSHOT_H                = "Muat snapshot sistem lain.\n\nSnapshot dibuat secara otomatis didalam folder log. Ia berisi informasi mengenai perangkat, driver, versi Windows, baterai dan monitor.\n\nSnapshot tidak mengandung informasi mengenai paket driver pada sistem lain.\n\nOleh karena itu, memuat snapshot memungkinkan emulasi dari sistem remote tetapi driver yang dicari berada dalam paket driver lokal."
 STR_EXTRACT                   = "Ekstrak ke..."

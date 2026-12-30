@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "blc"
 
 STR_LANG_NAME                 = "Norsk"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "Velg de nyeste driverpakkeoppdateringene"
 STR_TOOLS                     = "Verktøy"
 STR_TOOLS_H                   = "Snarveier til Windows-verktøy"
 STR_OPENLOGS                  = "Åpne logg"
-STR_OPENLOGS_H                = "Åpne mappen som inneholder loggfiler og snapshots.\n\nDu kan sende inn loggfiler til utvikler ved å åpne www.sdi-tool.org og gå til supportsiden.\n\nSnapshots kan bidra til å fjernhjelpe brukere til å velge korrekte drivere."
+STR_OPENLOGS_H                = "Åpne mappen som inneholder loggfiler og snapshots.\n\nSnapshots kan bidra til å fjernhjelpe brukere til å velge korrekte drivere."
 STR_SNAPSHOT                  = "Last inn snapshot..."
 STR_SNAPSHOT_H                = "Last inn snapshot fra et annet system.\n\nSnapshots lages automatisk i loggmappa. De inneholder informasjon om enheter, drivere, Windows-versjon, batteri og skjermer.\n\nSnapshots inneholder ikke informasjon om driverpakker på fjernsystemet.\n\nDerfor, laste snapshots muliggjør emulering av fjernsystem, men drivere søkes fra lokale driverpakker."
 STR_EXTRACT                   = "Pakk ut til..."

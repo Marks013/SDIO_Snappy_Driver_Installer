@@ -217,6 +217,23 @@ static std::string BrokenKey(const Hwidmatch *hwidmatch)
     return WStringToString(hwidmatch->getdrp_packname())+"|"+hwidmatch->getdrp_infpath()+hwidmatch->getdrp_infname();
 }
 
+// Some packs leave out a Microsoft file that their catalog lists (WdfCoInstaller*.dll).
+// Copies dropped into tools\SDIO\extras are added beside the inf; Windows still checks them against the catalog.
+static void AddExtraFiles(const wchar_t *inf)
+{
+    std::wstring dir=inf;
+    size_t slash=dir.rfind(L'\\');
+    if(slash==std::wstring::npos)return;
+    dir.resize(slash+1);
+    std::wstring extras=std::wstring(Settings.data_dir)+L"\\extras\\";
+    WIN32_FIND_DATAW fd;
+    HANDLE h=FindFirstFileW((extras+L"*.dll").c_str(),&fd);
+    if(h==INVALID_HANDLE_VALUE)return;
+    do if(CopyFileW((extras+fd.cFileName).c_str(),(dir+fd.cFileName).c_str(),TRUE))Log.print_con("Added %S\n",fd.cFileName);
+    while(FindNextFileW(h,&fd));
+    FindClose(h);
+}
+
 static std::wstring BrokenFileName()
 {
     return std::wstring(Settings.drp_dir)+L"\\_broken_drivers.txt";
@@ -614,6 +631,7 @@ unsigned int __stdcall Manager::thread_install(void *arg)
                        hwidmatch->getdrp_infname());
                 wsprintf(hwid,L"%S",hwidmatch->getdrp_drvHWID());
                 Log.print_con("Install32 '%S','%S'\n",hwid,inf);
+                AddExtraFiles(inf);
                 itembar->install_status=STR_INST_INSTALL;
                 MainWindow.redrawfield();
 

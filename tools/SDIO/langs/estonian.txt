@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "EK"
 
 STR_LANG_NAME                 = "Eesti"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "Valige uusimad draiveripaketid värskendused"
 STR_TOOLS                     = "Tööriistad"
 STR_TOOLS_H                   = "Windowsi tööriistade otseteed"
 STR_OPENLOGS                  = "Ava logi"
-STR_OPENLOGS_H                = "Ava kaust kus on logi- ja snapshot failid.\n\nLogifaile saab saata arendajatele leheküljel www.sdi-tool.org avades Support (tugi) leht mis asub sourceforge.net/projects/snappy-driver-installer/support.\n\nSnapshotid aitavad kasutajal kaugühenduse kaudu valida õiged draiverid."
+STR_OPENLOGS_H                = "Ava kaust kus on logi- ja snapshot failid.\n\nSnapshotid aitavad kasutajal kaugühenduse kaudu valida õiged draiverid."
 STR_SNAPSHOT                  = "Ava snapshot"
 STR_SNAPSHOT_H                = "Ava snapshot.\n\nSnapshotid luuakse automaatselt logifaili kausta. Snapshotid sisaldavad informatsiooni seadmete, draiverite, Windowsi versiooni, aku ja monitoride kohta.\n\nSnapshotid ei sisalda informatsiooni draiveri kogumikkude kohta kaugsüsteemis.\n\nSeega, snapshot emuleerib kaugsüsteemi, kuid draivereid otsitakse kohalikust kogumikust"
 STR_EXTRACT                   = "Paki lahti..."

@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "Tilt, Rukoto"
 
 STR_LANG_NAME                 = "日本語"

@@ -1,6 +1,6 @@
 # SDIO Custom (não oficial)
 
-Versão modificada e **não oficial** do [Snappy Driver Installer Origin](https://sourceforge.net/projects/snappy-driver-installer-origin/) (SDIO) r898, um programa portátil para Windows que encontra, baixa e instala drivers.
+Versão modificada e **não oficial** do Snappy Driver Installer Origin (SDIO) r898, um programa portátil para Windows que encontra, baixa e instala drivers.
 
 O SDIO é de **Glenn Delahoy** e deriva do Snappy Driver Installer, de **BadPointer**. Este projeto não é mantido nem apoiado pelos autores originais. Problemas desta versão devem ser relatados aqui, não a eles.
 
@@ -8,7 +8,7 @@ O SDIO é de **Glenn Delahoy** e deriva do Snappy Driver Installer, de **BadPoin
 
 ## Baixar e usar
 
-1. Baixe o `SDI_Custom_r898.zip` na página de [Releases](https://github.com/Marks013/SDIO_Snappy_Driver_Installer/releases/latest).
+1. Baixe o `SDI_Custom_r899.zip` na página de [Releases](https://github.com/Marks013/SDIO_Snappy_Driver_Installer/releases/latest).
 2. Extraia tudo para uma pasta.
 3. Abra `SDI_x64R.exe`. Ele pede permissão de administrador, necessária para instalar drivers.
 4. Use o botão **Atualizações** para baixar os índices e os pacotes de drivers.

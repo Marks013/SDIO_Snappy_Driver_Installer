@@ -15,22 +15,22 @@ Snappy Driver Installer Origin.  If not, see <http://www.gnu.org/licenses/>.
 
 #ifndef SVNREV_H
 #define SVNREV_H
-#define SVN_REV 898
-#define SVN_REV_STR "898"
+#define SVN_REV 899
+#define SVN_REV_STR "899"
 
 /* Date of the last commit */
-#define SVN_REV_D "19"
+#define SVN_REV_D "29"
 #define SVN_REV_M "12"
 #define SVN_REV_Y 2026
 
 #if 1
-#define SVN_BUILD_NOTE "CUSTOM BUILD r898"
+#define SVN_BUILD_NOTE "CUSTOM BUILD r899"
 #else
 #define SVN_BUILD_NOTE ""
 #endif
 
-#define SVN_BUILD_REV "Revision: R898"
-#define SVN_BUILD_DATE "Build Date: 19 Dec 2026"
+#define SVN_BUILD_REV "Revision: R899"
+#define SVN_BUILD_DATE "Build Date: 29 Dec 2026"
 #define COPYRIGHT_DATE "(C) Copyright 2026"
 
 #endif

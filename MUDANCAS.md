@@ -1,6 +1,6 @@
 # Mudanças em relação ao SDIO r898
 
-Base: Snappy Driver Installer Origin, repositório SVN oficial no SourceForge, revisão 898.
+Base: Snappy Driver Installer Origin, revisão 898.
 Modificações feitas em dezembro de 2026.
 
 - Port para MSVC v143 (C++17) e libtorrent 2.0; ponteiros de tema corrigidos para 64 bits.
@@ -37,4 +37,9 @@ Modificações feitas em dezembro de 2026.
 - Pacote ausente é informado em poucos segundos (antes esperava 100 s; em pasta de rede a espera longa continua).
 - 'Selecionar tudo' não marca o Alternative A2DP (Luculent), que é pago com período de teste. Continua podendo ser marcado à mão.
 
-**Ainda sem correção:** o download pode ficar um tempo parado perto do fim, à espera dos últimos pedaços; e alguns blocos chegam corrompidos do torrent e são baixados de novo.
+- Driver BattMon: o pacote vem sem um arquivo que o catálogo dele lista. A pasta tools\SDIO\extras traz o WdfCoInstaller01009.dll da Microsoft, copiado para junto do .inf antes de instalar.
+- 'Selecionar tudo' não marca o BattMon (Luculent); ele continua podendo ser marcado à mão.
+- Links do site do autor original retirados das telas, dos arquivos de idioma e da documentação. Créditos e licença mantidos.
+- Versão r899, de 29/12/2026.
+
+**Download, sem correção no programa:** parte das peças chega corrompida de outros usuários da rede torrent (também acontece sem o servidor web). O programa confere, baixa de novo e bloqueia quem enviou, e isso às vezes atrasa o final.

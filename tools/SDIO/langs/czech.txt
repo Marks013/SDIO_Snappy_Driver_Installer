@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "lenochod,Stoker"
 
 STR_LANG_NAME                 = "Čeština"

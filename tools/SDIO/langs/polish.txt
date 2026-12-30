@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "Łukasz Sumera, aktualizacja Piotr Brodowicz"
 
 STR_LANG_NAME                 = "Polski"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "Wybierz najnowsze aktualizacje pakietów sterow
 STR_TOOLS                     = "Przybory"
 STR_TOOLS_H                   = "Skróty do narzędzi systemu Windows"
 STR_OPENLOGS                  = "Otwórz dzienniki"
-STR_OPENLOGS_H                = "Otwórz folder zawierający dzienniki i migawki.\n\nMożesz przesłać plik z dziennikiem do autora korzystając ze strony www.sdi-tool.org korzystając z zakładki wsparcia.\n\nMigawki mogą zostać użyte do zdalnej pomocy użytkownikowi w wybraniu odpowiednich sterowników."
+STR_OPENLOGS_H                = "Otwórz folder zawierający dzienniki i migawki.\n\nMigawki mogą zostać użyte do zdalnej pomocy użytkownikowi w wybraniu odpowiednich sterowników."
 STR_SNAPSHOT                  = "Wczytaj migawkę..."
 STR_SNAPSHOT_H                = "Wczytaj migawkę innego systemu.\n\nMigawki są automatycznie tworzone w folderze z dziennikami. Zawierają informację o urządzeniach, sterownikach, wersji Windows, baterii i monitorach.\n\nMigawki nie zawierają informacji o pakietach sterowników na zdalnym systemie.\n\nWczytanie migawki umożliwiają zdalną emulację systemu, ale sterowniki są wyszukiwane w lokalnych pakietach ze sterownikami."
 STR_EXTRACT                   = "Wypakuj do..."

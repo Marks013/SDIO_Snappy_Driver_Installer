@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "EDsOn GENuInO, Felipe"
 
 STR_LANG_NAME                 = "Português Brasileiro"

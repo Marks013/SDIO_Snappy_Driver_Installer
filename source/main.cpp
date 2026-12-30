@@ -1102,18 +1102,6 @@ static INT_PTR CALLBACK AboutBoxProc(HWND hwnd,UINT msg,WPARAM wParam,LPARAM lPa
             return TRUE;
         }
 
-    case WM_SETCURSOR:
-        // 2 hyperlinks
-        if ((LOWORD(lParam)==HTCLIENT) &&
-            ((GetDlgCtrlID((HWND)wParam) == IDD_ABOUT_T8)||
-             (GetDlgCtrlID((HWND)wParam) == IDD_ABOUT_T9)))
-        {
-            SetCursor(LoadCursor(nullptr, IDC_HAND));
-            SetWindowLongPtr(hwnd, DWLP_MSGRESULT, TRUE);
-            return true;
-        }
-        break;
-
     case WM_COMMAND:
         switch(wParam)
         {
@@ -1122,9 +1110,6 @@ static INT_PTR CALLBACK AboutBoxProc(HWND hwnd,UINT msg,WPARAM wParam,LPARAM lPa
                 return TRUE;
             case IDCANCEL:
                 EndDialog(hwnd,wParam);
-                break;
-            case IDD_ABOUT_T8:
-                System.run_command(L"open",WEB_HOMEPAGE,SW_SHOWNORMAL,0);
                 break;
             default:
                 break;
@@ -1138,8 +1123,6 @@ static INT_PTR CALLBACK AboutBoxProc(HWND hwnd,UINT msg,WPARAM wParam,LPARAM lPa
         HWND Ctl3=GetDlgItem(hwnd,IDD_ABOUT_T3);
         HWND Ctl4=GetDlgItem(hwnd,IDD_ABOUT_T4);
         HWND Ctl6=GetDlgItem(hwnd,IDD_ABOUT_T6);
-        HWND Ctl8=GetDlgItem(hwnd,IDD_ABOUT_T8);
-        HWND Ctl9=GetDlgItem(hwnd,IDD_ABOUT_T9);
         HDC hdcStatic=(HDC)wParam;
 
         if((HWND)lParam==Ctl1)
@@ -1160,16 +1143,6 @@ static INT_PTR CALLBACK AboutBoxProc(HWND hwnd,UINT msg,WPARAM wParam,LPARAM lPa
                                          ANTIALIASED_QUALITY,DEFAULT_PITCH,
                                          L"MS Sans Serif");
             SelectObject(hdcStatic,hFont);
-        }
-        else if(((HWND)lParam==Ctl8)||(HWND)lParam==Ctl9)
-        {
-            HFONT hFont = CreateFont(10,0,0,0,550,
-                                         FALSE,FALSE,FALSE,
-                                         ANSI_CHARSET,OUT_DEVICE_PRECIS,CLIP_MASK,
-                                         ANTIALIASED_QUALITY,DEFAULT_PITCH,
-                                         L"MS Sans Serif");
-            SelectObject(hdcStatic,hFont);
-            SetTextColor(hdcStatic, RGB(0,0,255));
         }
         SetBkMode(hdcStatic,TRANSPARENT);
         return (INT_PTR)g_hbrDlgBackground;

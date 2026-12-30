@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "Luís Barroso, revisto por Aníbal Ribeiro"
 
 STR_LANG_NAME                 = "Português Europeu"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "Seleccione as actualizações mais recentes dos
 STR_TOOLS                     = "Ferramentas"
 STR_TOOLS_H                   = "Atalhos para ferramentas do Windows"
 STR_OPENLOGS                  = "Abrir registos"
-STR_OPENLOGS_H                = "Abre a pasta que contém os registos e as capturas.\n\nPode enviar os ficheiros de registo para o programador acedendo à página de suporte em www.sdi-tool.org.\n\nAs capturas podem ser usadas para ajudar remotamente utilizadores a escolher os controladores correctos."
+STR_OPENLOGS_H                = "Abre a pasta que contém os registos e as capturas.\n\nAs capturas podem ser usadas para ajudar remotamente utilizadores a escolher os controladores correctos."
 STR_SNAPSHOT                  = "Carregar captura..."
 STR_SNAPSHOT_H                = "Carregar capturas de outro sistema.\n\nAs capturas são criadas automaticamente na pasta de registo. Estes contêm informações sobre dispositivos, controladores, versão do Windows, bateria e monitores.\n\nInstantâneos não contêm informações sobre pacotes de controladores do sistema remoto.\n\nPortanto, o carregamento do instantâneo permite a emulação do sistema remoto, mas os controladores são procurados nos pacotes locais."
 STR_EXTRACT                   = "Extrair para..."

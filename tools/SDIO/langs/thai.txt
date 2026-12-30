@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "KAUW5164"
 
 STR_LANG_NAME                 = "ภาษาไทย"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "เลือกไดรเวอร์ล่�
 STR_TOOLS                     = "เครื่องมือ"
 STR_TOOLS_H                   = "ทางลัดไปยังเครื่องมือของ Windows"
 STR_OPENLOGS                  = "เปิดไฟล์ logs"
-STR_OPENLOGS_H                = "เปิดโฟลเดอร์ที่เก็บไฟล์ logs และ snapshots\n\nคุณสามารถ submit log files ให้กับผู้พัฒนาได้ที่ www.sdi-tool.org และไปยังหน้า support .\n\nSnapshots สามารถช่วยเลือก driver ให้ได้"
+STR_OPENLOGS_H                = "เปิดโฟลเดอร์ที่เก็บไฟล์ logs และ snapshots\n\nSnapshots สามารถช่วยเลือก driver ให้ได้"
 STR_SNAPSHOT                  = "โหลดไฟล์ snapshot..."
 STR_SNAPSHOT_H                = "โหลด snapshot ของระบบอื่น\n\nSnapshots จะถูกสร้างขึ้นโดยอัตโนมัติในโฟลเดอร์ log พวกเขามีข้อมูลเกี่ยวกับอุปกรณ์ ไดร์เวอร์ รุ่นของวินโดว์ส แบตเตอรี่และจอภาพ\n\nSnapshots ไม่มีข้อมูลเกี่ยวกับแพ็คไดร์เวอร์บนระบบรีโมท\n\nดังนั้นการโหลด snapshot จะช่วยเรื่องการจำลองของระบบรีโมท แต่ไดร์เวอร์จะถูกค้นหาใน แพ็คไดร์เวอร์ก่อนเสมอ"
 STR_EXTRACT                   = "แยกไปยัง..."

@@ -11,4 +11,3 @@
 
 Ao contribuir, você concorda em licenciar seu código sob a GNU GPL v3.
 
-Se o defeito também existir no SDIO original, avise no [fórum oficial](https://www.glenn.delahoy.com/community/snappy-driver-installer-origin/).

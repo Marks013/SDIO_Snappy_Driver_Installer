@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "Dannyict"
 
 STR_LANG_NAME                 = "Nederlands"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "Selecteer de laatste updates voor stuurprogramm
 STR_TOOLS                     = "Gereedschap"
 STR_TOOLS_H                   = "Sneltoetsen naar Windows-tools"
 STR_OPENLOGS                  = "Open logboek"
-STR_OPENLOGS_H                = "Open de map met logboeken en snapshots.\n\nU kunt logbestanden voorleggen aan de ontwikkelaar door naar www.sdi-tool.org te gaan en dan naar de steun page.\n\nSnapshots kan worden gebruikt om op afstand gebruikers te helpen plukken juiste stuurprogramma's."
+STR_OPENLOGS_H                = "Open de map met logboeken en snapshots.\n\nSnapshots kan worden gebruikt om op afstand gebruikers te helpen plukken juiste stuurprogramma's."
 STR_SNAPSHOT                  = "Laad snapshot..."
 STR_SNAPSHOT_H                = "Laad snapshots van een andere systeem.\n\nSnapshots worden automatisch gemaakt in de map log. Ze bevatten informatie over apparaten, stuurprogramma's, Windows-versie, batterij en beeldschermen.\n\nMomentopnamen bevatten geen informatie over driverpacks op de externe system.\n\ndus, emulatie van het externe systeem laden van de momentopname staat maar bestuurders zijn onderzocht in lokale driverpacks."
 STR_EXTRACT                   = "Uitpakken naar..."

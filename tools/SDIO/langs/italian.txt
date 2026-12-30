@@ -1,5 +1,4 @@
-﻿// send updates to translations@snappy-driver-installer.org
-
+﻿
 STR_TRANSLATORS               = "Alberto, Ame"
 
 STR_LANG_NAME                 = "Italiano"
@@ -37,7 +36,7 @@ STR_UPDATES_DRIVERS_H         = "Selezionare gli ultimi aggiornamenti dei driver
 STR_TOOLS                     = "Strumenti"
 STR_TOOLS_H                   = "Scorciatoie per gli strumenti di Windows"
 STR_OPENLOGS                  = "Apri logs"
-STR_OPENLOGS_H                = "Apri la cartella contenente i log e gli snapshot.\n\nPuoi inviare i file di log agli sviluppatori andando su www.sdi-tool.org, poi alla pagina di supporto.\n\nGli snapshot possono essere utilizzati da remoto per aiutare gli utenti a selezionare i driver corretti."
+STR_OPENLOGS_H                = "Apri la cartella contenente i log e gli snapshot.\n\nGli snapshot possono essere utilizzati da remoto per aiutare gli utenti a selezionare i driver corretti."
 STR_SNAPSHOT                  = "Carica snapshot..."
 STR_SNAPSHOT_H                = "Carica snapshot di un altro sistema.\n\nLe Snapshot vengono creati automaticamente nella cartella log. Esse contengono informazioni sulle periferiche, driver, versione di Windows, batteria e schermi.\n\nLe Snapshot non contengono informazioni sui driver pack dei sistemi remoti.\n\nQuindi, il caricamento di snapshot permette l'emulazione del sistema remoto, ma i driver sono da ricercare nei Driver Pack locali."
 STR_EXTRACT                   = "Estrai in..."
