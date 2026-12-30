@@ -31,8 +31,6 @@ Get-FileHash .\SDI_Custom_r*.zip -Algorithm SHA256
 
 **É o SDIO oficial?** Não. É uma modificação independente, com o código aberto neste repositório.
 
-**Por que o Windows mostra um aviso ao abrir?** Porque o executável não tem assinatura digital.
-
 **Posso usar depois sem internet?** Para guardar os pacotes baixados, desative a opção de excluir os pacotes após a instalação, que vem ligada.
 
 **Encontrei um problema.** Abra uma [issue](https://github.com/Marks013/SDIO_Snappy_Driver_Installer/issues).
